@@ -20,7 +20,7 @@ redirect_from:
 
 <div style="width: 100%; max-width: 1200px; margin: 0 auto;">
   <iframe 
-    src="assets/philosophers-svg2026.html" 
+    src="assets/philosophers-centered.html" 
     width="100%" 
     height="600px" 
     frameborder="0" 
