@@ -22,7 +22,6 @@ redirect_from:
   <iframe 
     src="assets/philosophers-centered.html" 
     width="100%" 
-    height="100%" 
     frameborder="0" 
     scrolling="no"
     style="border: none;"
